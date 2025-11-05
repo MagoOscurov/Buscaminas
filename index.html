@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscaminas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Buscaminas</h1>
+        
+        <div class="difficulty">
+            <h2>Selecciona la dificultad:</h2>
+            <div class="difficulty-buttons">
+                <button onclick="startGame('easy')">Fácil</button>
+                <button onclick="startGame('medium')">Intermedio</button>
+                <button onclick="startGame('hard')">Difícil</button>
+            </div>
+        </div>
+
+        <div class="game-info">
+            <div class="mines-remaining">Minas: <span id="mines-count">0</span></div>
+            <div class="time">Tiempo: <span id="time">0</span>s</div>
+            <button onclick="resetGame()" class="reset-btn">Reiniciar</button>
+        </div>
+
+        <div id="board" class="game-board"></div>
+        
+        <div id="game-message"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
